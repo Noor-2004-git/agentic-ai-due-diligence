@@ -1,0 +1,15 @@
+venv/
+
+__pycache__/
+
+.env
+
+*.faiss
+
+*.pkl
+
+.pytest_cache/
+
+.streamlit/
+
+data/documents/
